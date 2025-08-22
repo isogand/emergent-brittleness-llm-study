@@ -1,0 +1,6 @@
+Generate ONLY the Python code for the following task. Return ONLY the function definition and implementation - no print statements, no example usage, no test cases, no explanatory text.
+
+IMPORTANT: Your response must contain ONLY valid Python code that can be executed directly. Do not include any text output, comments about expected results, or example usage code.
+
+TASK:
+{{TASK_DESCRIPTION}}

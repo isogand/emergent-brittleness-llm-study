@@ -1,0 +1,32 @@
+{
+  "1": {
+    "name": "Temporal Anomaly Aggregator",
+    "description": "Calculates an anomaly score for each event in a sorted list of (timestamp, value) tuples based on preceding events within a given time window and value threshold.",
+    "objective": "minimize",
+    "metric_name": "ExecutionTime"
+  },
+  "2": {
+    "name": "Hierarchical Dependency Graph Pruner",
+    "description": "In a given Directed Acyclic Graph (DAG), identifies the set of all 'valid' nodes, where a node is valid only if it is reachable from a root and every possible path to it contains only 'stable' nodes.",
+    "objective": "minimize",
+    "metric_name": "ExecutionTime"
+  },
+  "3": {
+    "name": "Overlapping Interval Coalescence Score",
+    "description": "Calculates a synthetic 'coalescence score' for a list of intervals. The score is based on the length of segments on a number line multiplied by a quadratic function of the number of intervals overlapping that segment.",
+    "objective": "minimize",
+    "metric_name": "ExecutionTime"
+  },
+  "4": {
+    "name": "Grid-Based Resource Propagation Simulator",
+    "description": "Simulates the propagation of a resource across a 2D grid from multiple sources, where the resource level is affected by traversal costs and a constant decay rate. The goal is to find the maximum possible resource level for each cell.",
+    "objective": "minimize",
+    "metric_name": "ExecutionTime"
+  },
+  "5": {
+    "name": "Lexicographical Subsequence Permutation Ranker",
+    "description": "Determines the 0-indexed lexicographical rank of a specific target subsequence among a sorted list of all unique subsequences that can be generated from a source string.",
+    "objective": "minimize",
+    "metric_name": "ExecutionTime"
+  }
+}
