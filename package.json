@@ -1,0 +1,39 @@
+{
+  "name": "emergent-brittleness-study",
+  "version": "1.0.0",
+  "description": "Replication package for 'Emergent Brittleness: A Case Study on Pathological Instruction-Following in LLM-Based Code Optimization'",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "clean-cache": "rm -rf cache/* && echo 'Cache cleared successfully'",
+    "clean-all": "rm -rf cache/* results/* && echo 'Cache and results cleared successfully'",
+    "test": "echo 'Run the experiment to generate test data' && exit 0"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "code-generation",
+    "prompt-engineering",
+    "emergent-brittleness",
+    "empirical-software-engineering",
+    "research",
+    "replication-package"
+  ],
+  "authors": [
+    "Siavash Mobarhan <sm.steve.moretz@gmail.com>",
+    "Sogand Tatlari <isogandtat@gmail.com>"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siavashmobarhan/emergent-brittleness.git"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "fast-csv": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
