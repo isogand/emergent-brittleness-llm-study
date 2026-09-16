@@ -1,17 +1,17 @@
 # Emergent Brittleness: A Case Study on Pathological Instruction-Following in LLM-Based Code Optimization
 
-[![Paper](https://img.shields.io/badge/paper-arxiv.XXXX.XXXXX-B31B1B.svg)](https://arxiv.org/abs/XXXX.XXXXX)
+[![Preprint](https://img.shields.io/badge/preprint-Zenodo-blue.svg)](https://doi.org/10.5281/zenodo.17116501)
 
 **Authors:** Siavash Mobarhan, Sogand Tatlari  
-**Contact:** sm.steve.moretz@gmail.com, isogandtat@gmail.com  
+**Contact:** sm.siavash.mobarhan@gmail.com, sogandtatlari1999@gmail.com  
 
 This repository contains the official implementation and replication package for the paper **"Emergent Brittleness: A Case Study on Pathological Instruction-Following in LLM-Based Code Optimization."**
 
 ## Overview
 
-We question the common assumption that LLM performance is always improved by advanced prompting methods. We demonstrate that advanced prompts cause **catastrophic failure modes** for some model architectures and reveal dangerous model-specific attack channels that standard prompt engineering practices cannot preclude.
+We question the common assumption that LLM performance is always improved by advanced prompting methods. We demonstrate that advanced prompts can cause significant failure modes for some model architectures, revealing model-specific interaction effects that standard prompt engineering practices do not account for.
 
-Utilizing a comprehensive 3×3×5 factorial experimental design, our findings indicate that advanced 'expert' prompts result in statistically significant adverse interactions, subsequently diminishing solution accuracy on particular models (p=0.030 for gemini-2.5-flash-lite, p=0.098 for qwen-2.5-72b-instruct). Of greater concern, our research revealed that prompting strategies can severely impair performance in model-specific manners, notably with the persona prompt leading to a marked decline in performance specifically on the Qwen model (p=0.059).
+Utilizing a comprehensive 3×3×5 factorial experimental design, our findings indicate that advanced 'expert' prompts result in a statistically significant adverse interaction, reducing solution accuracy for gemini-2.5-flash-lite (p=0.030), with a similar non-significant trend for qwen-2.5-72b-instruct (p=0.098). We also found that the persona prompt showed a trend toward degrading performance specifically on the Qwen model (p=0.059), an effect not observed in Gemini models.
 
 ## Installation
 
@@ -19,8 +19,8 @@ The code was tested using Python 3.11.13 and Node.js v22.17.0. To set up the env
 
 ```bash
 # Clone this repository
-git clone <repository-url>
-cd paper2
+git clone https://github.com/isogand/emergent-brittleness-llm-study.git
+cd emergent-brittleness-llm-study
 
 # Create and activate a Python virtual environment
 python3 -m venv venv
@@ -79,9 +79,9 @@ Running this code will:
 
 Upon completing the execution of the script, the test values and results obtained will confirm the requisite results described in the paper:
 
-* **Model-Specific Prompt Interactions:** Expert prompts create statistically significant negative interactions with specific models, reducing correctness (p=0.030 for gemini-2.5-flash-lite, p=0.098 for qwen-2.5-72b-instruct) (**Figure 2** of the paper).
+* **Model-Specific Prompt Interactions:** The expert prompt shows a statistically significant negative interaction with correctness for gemini-2.5-flash-lite (p=0.030), and a similar non-significant trend for qwen-2.5-72b-instruct (p=0.098) (**Figure 2** of the paper).
 
-* **Catastrophic Performance Degradation:** The persona prompt causes significant performance degradation specifically on the Qwen model (p=0.059), an effect not observed in Gemini models (**Figure 3** of the paper).
+* **Trend Toward Performance Degradation:** The persona prompt shows a trend toward performance degradation specifically on the Qwen model (p=0.059), an effect not observed in Gemini models (**Figure 3** of the paper).
 
 * **Capability Quadrant Visualization:** The interaction between model architecture and prompt strategy creates distinct failure patterns that can be visualized in a capability quadrant (**Figure 1** of the paper).
 
@@ -93,9 +93,10 @@ If you benefit from this work in your own research, you might like to cite our p
 @article{mobarhan2025emergent,
   title={Emergent Brittleness: A Case Study on Pathological Instruction-Following in LLM-Based Code Optimization},
   author={Mobarhan, Siavash and Tatlari, Sogand},
-  journal={arXiv preprint},
+  journal={Preprint},
   year={2025},
-  url={https://arxiv.org/abs/XXXX.XXXXX}
+  doi={10.5281/zenodo.17116501},
+  url={https://doi.org/10.5281/zenodo.17116501}
 }
 ```
 
